@@ -3868,5 +3868,95 @@
     "fuente": "ENRE 0083D74210C6DE0303258EAD004257AD",
     "nivel": "N2",
     "periodo": "2026-11"
+  },
+  {
+    "bloques": [
+      {
+        "cargoFijo": 1911.82,
+        "cargoVariableBase": 168.768,
+        "cargoVariableExcedente": 168.768,
+        "hastaKwh": 150
+      },
+      {
+        "cargoFijo": 4077.62,
+        "cargoVariableBase": 169.465,
+        "cargoVariableExcedente": 169.465,
+        "hastaKwh": 400
+      },
+      {
+        "cargoFijo": 13390.0,
+        "cargoVariableBase": 182.353,
+        "cargoVariableExcedente": 182.353,
+        "hastaKwh": 500
+      },
+      {
+        "cargoFijo": 21420.99,
+        "cargoVariableBase": 186.547,
+        "cargoVariableExcedente": 186.547,
+        "hastaKwh": 600
+      },
+      {
+        "cargoFijo": 45149.38,
+        "cargoVariableBase": 186.862,
+        "cargoVariableExcedente": 186.862,
+        "hastaKwh": 700
+      },
+      {
+        "cargoFijo": 70422.26,
+        "cargoVariableBase": 203.681,
+        "cargoVariableExcedente": 203.681,
+        "hastaKwh": 1400
+      }
+    ],
+    "consumoBaseKwh": 0,
+    "distribuidora": "edenor",
+    "fuente": "ENRE B47DFEB7A1D1149003258EBF006AA67F",
+    "nivel": "N1",
+    "periodo": "2026-12"
+  },
+  {
+    "bloques": [
+      {
+        "cargoFijo": 1911.82,
+        "cargoVariableBase": 70.908,
+        "cargoVariableExcedente": 70.908,
+        "hastaKwh": 150
+      },
+      {
+        "cargoFijo": 4077.62,
+        "cargoVariableBase": 71.604,
+        "cargoVariableExcedente": 169.465,
+        "hastaKwh": 400
+      },
+      {
+        "cargoFijo": 13390.0,
+        "cargoVariableBase": 84.493,
+        "cargoVariableExcedente": 182.353,
+        "hastaKwh": 500
+      },
+      {
+        "cargoFijo": 21420.99,
+        "cargoVariableBase": 88.687,
+        "cargoVariableExcedente": 186.547,
+        "hastaKwh": 600
+      },
+      {
+        "cargoFijo": 45149.38,
+        "cargoVariableBase": 89.001,
+        "cargoVariableExcedente": 186.862,
+        "hastaKwh": 700
+      },
+      {
+        "cargoFijo": 70422.26,
+        "cargoVariableBase": 105.82,
+        "cargoVariableExcedente": 203.681,
+        "hastaKwh": 1400
+      }
+    ],
+    "consumoBaseKwh": 300,
+    "distribuidora": "edenor",
+    "fuente": "ENRE B47DFEB7A1D1149003258EBF006AA67F",
+    "nivel": "N2",
+    "periodo": "2026-12"
   }
 ]
